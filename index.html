@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Morus: a browser for building web pages</title>
+  <meta name="description" content="A Windows browser that shows your code and your page side by side, and starts a localhost server from any folder.">
+  <meta property="og:title" content="Morus: a browser for building web pages">
+  <meta property="og:description" content="Your code and your page in one window, with a localhost server for any folder.">
+  <meta property="og:image" content="https://0xhekr.github.io/morus-releases/images/share.png">
+  <link rel="icon" href="images/morus-icon.svg">
+  <link rel="alternate" hreflang="en" href="https://0xhekr.github.io/morus-releases/">
+  <link rel="alternate" hreflang="ko" href="https://0xhekr.github.io/morus-releases/ko/">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="bar">
+    <a class="home" href="#top" aria-label="Morus"><img src="images/morus-icon.svg" width="30" height="30" alt=""></a>
+    <a href="#features">Features</a>
+    <a href="https://github.com/0xHEkR/morus-releases/issues/new">Report a bug</a>
+    <a href="ko/" lang="ko" hreflang="ko">한국어</a>
+  </nav>
+
+  <header class="sky" id="top">
+    <svg class="cloud" viewBox="0 0 220 80" aria-hidden="true"><path fill="#fff" d="M30 80a26 26 0 0 1 4-51 42 42 0 0 1 78-8 34 34 0 0 1 56 18 21 21 0 0 1 22 41Z"/></svg>
+    <svg class="cloud" viewBox="0 0 220 80" aria-hidden="true"><path fill="#fff" d="M30 80a26 26 0 0 1 4-51 42 42 0 0 1 78-8 34 34 0 0 1 56 18 21 21 0 0 1 22 41Z"/></svg>
+    <svg class="cloud" viewBox="0 0 220 80" aria-hidden="true"><path fill="#fff" d="M30 80a26 26 0 0 1 4-51 42 42 0 0 1 78-8 34 34 0 0 1 56 18 21 21 0 0 1 22 41Z"/></svg>
+    <img class="bird" src="images/morus-bird.svg" width="640" height="400" alt="">
+    <h1>Morus</h1>
+    <p class="tagline">Your code. Your page. One window.</p>
+    <a class="download" href="https://github.com/0xHEkR/morus-releases/releases/latest/download/Morus-Setup.exe">Download for Windows (0.15.0)</a>
+    <svg class="wave back" viewBox="0 0 2400 64" preserveAspectRatio="none" aria-hidden="true"><path d="M0 64V32Q150 4 300 32T600 32T900 32T1200 32T1500 32T1800 32T2100 32T2400 32V64Z"/></svg>
+    <svg class="wave front" viewBox="0 0 2400 64" preserveAspectRatio="none" aria-hidden="true"><path d="M0 64V32Q150 4 300 32T600 32T900 32T1200 32T1500 32T1800 32T2100 32T2400 32V64Z"/></svg>
+  </header>
+
+  <main class="sea">
+    <div class="wrap">
+      <img class="screen" id="features" src="images/split.webp" width="1920" height="1032" alt="A Morus window with app.js on the left and the weather page it builds on the right">
+
+      <section class="step">
+        <div>
+          <h2>Open a folder, start a server</h2>
+          <p>Drop in a project folder and right-click it. Morus asks before running a Node project’s script.</p>
+        </div>
+        <img src="images/server.webp" width="780" height="500" loading="lazy" alt="The folder menu, with Start localhost server at the top">
+      </section>
+
+      <section class="plain">
+        <h2>Perfect for game developers</h2>
+        <p>Open GLB, FBX, OBJ, and STL models next to your running game.</p>
+        <img src="images/game.webp" width="1920" height="1032" loading="lazy" alt="A 3D gannet model on the left and the game that uses it running on the right">
+      </section>
+
+      <section class="step flip">
+        <div>
+          <h2>Commit without leaving</h2>
+          <p>Pick the changed files, then commit or push. Requires Git.</p>
+        </div>
+        <img src="images/commit.webp" width="860" height="490" loading="lazy" alt="The commit window with two changed files selected">
+      </section>
+
+      <dl class="get">
+        <dt>Windows shows a warning</dt>
+        <dd>Morus isn’t code-signed yet. If you downloaded it here, choose “More info”, then “Run anyway”.</dd>
+        <dt>Requirements</dt>
+        <dd>64-bit Windows 10 or 11</dd>
+        <dt>Your data</dt>
+        <dd>History, open tabs, and settings stay on your computer. We don’t collect them.</dd>
+        <dt>Beta</dt>
+        <dd>Back up important files first.</dd>
+      </dl>
+    </div>
+  </main>
+</body>
+</html>

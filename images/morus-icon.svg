@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Morus">
+  <defs>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#1C86D1"/><stop offset="1" stop-color="#0A3F78"/></linearGradient>
+    <clipPath id="tile"><rect width="512" height="512" rx="116"/></clipPath>
+    <clipPath id="head"><path d="M-20 540V462C62 430 78 350 88 270C100 158 160 88 242 88C312 88 356 134 366 204L326 312C292 360 262 410 258 540Z"/></clipPath>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect width="512" height="512" fill="url(#sea)"/>
+    <path d="M352 184C404 226 452 310 474 414C476 425 466 430 457 423C408 380 352 344 288 322C270 268 296 204 352 184Z" fill="#D5E3EF"/>
+    <path d="M-20 540V462C62 430 78 350 88 270C100 158 160 88 242 88C312 88 356 134 366 204C334 218 312 262 322 318C290 362 262 412 258 540Z" fill="#fff"/>
+    <path clip-path="url(#head)" d="M70 366C122 330 128 268 170 232C216 194 296 200 372 190V60H40V366Z" fill="#F2B45C"/>
+    <path d="M362 190C330 194 280 202 240 228C270 246 300 262 318 284C324 296 332 308 344 318C336 298 336 280 342 268C384 304 430 354 466 412C436 342 400 286 362 246C368 228 368 208 362 190Z" fill="#14202E"/>
+    <circle cx="294" cy="226" r="34" fill="#14202E"/><circle cx="294" cy="226" r="25" fill="#7CC4F5"/><circle cx="299" cy="227" r="11.500" fill="#14202E"/>
+  </g>
+</svg>
